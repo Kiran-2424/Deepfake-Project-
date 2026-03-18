@@ -1,0 +1,16 @@
+Steps 
+
+.\.venv\Scripts\activate
+streamlit run app.py
+
+
+
+---------------------------------
+
+to exit streamlit
+ctrl + c
+
+
+to exit venv type command:
+
+deactivate
